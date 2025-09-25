@@ -1,0 +1,29 @@
+{
+    "Tarefas" : [
+      {
+        "id": 1,
+        "title": "Estudo",
+        "isFavorite": false,
+        "isDone": false
+        
+      },
+      {
+        "id": 2,
+        "title": "Fazer dieta",
+        "isDone": false,
+        "isFavorite": false
+      },
+      {
+        "id": 3,
+        "title": "Natação",
+        "isDone": false,
+        "isFavorite": false
+      },
+      {
+        "id": 4,
+        "title": "Trabalhar",
+        "isDone": false,
+        "isFavorite": false
+      }
+    ]
+  }
